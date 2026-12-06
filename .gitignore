@@ -1,0 +1,6 @@
+.DS_Store
+.ipynb_checkpoints/
+anaconda_projects/
+__MACOSX/
+__pycache__/
+*.pyc
